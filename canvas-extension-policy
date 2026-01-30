@@ -1,0 +1,91 @@
+Privacy Policy for Unipal’s Canvas Extension
+
+Effective Date: January 30th, 2026
+This Privacy Policy describes how Unipal (“we,” “us,” or “our”) collects, uses, and handles information through Unipal’s Canvas Extension (the “Extension”). This policy applies solely to the Extension and does not govern the Unipal website or any other Unipal services unless expressly stated.
+
+1. Purpose of the Extension
+
+Unipal’s Canvas Extension is designed to integrate with the Canvas Learning Management System (“Canvas”) in order to assist users with academic organization, grade tracking, and related educational features. The Extension operates only when the user accesses Canvas-supported domains.
+
+2. Information Collected
+2.1 Canvas-Derived Data
+
+When the user is logged into Canvas, the Extension may access and process the following information made available by Canvas:
+
+Course metadata (such as course names and identifiers)
+
+Assignment and assignment group information
+
+Submission metadata (including submission timestamps and grading status)
+
+Grades and scores, when available
+
+User profile identifiers provided by Canvas (such as user ID and institutional email)
+
+This data is collected solely to provide the Extension’s core functionality.
+
+2.2 Browser and Tab Access
+
+The Extension requests permission to access browser tabs in order to:
+
+Detect active Canvas tabs
+
+Inject scripts required to retrieve Canvas data
+
+Initiate synchronization actions requested by the user
+
+The Extension does not monitor browsing activity outside of Canvas domains and does not collect browsing history unrelated to Canvas.
+
+3. How Information Is Used
+
+Information collected by the Extension is used exclusively to:
+
+Display academic data to the user
+
+Synchronize Canvas data with Unipal’s backend services at the user’s request
+
+Improve accuracy and reliability of academic insights provided by the Extension
+
+Collected data is not used for advertising, tracking, or behavioral profiling.
+
+4. Data Transmission and Storage
+4.1 Transmission
+
+When the user initiates a sync, relevant Canvas data may be transmitted securely to Unipal’s backend servers for processing.
+
+4.2 Storage
+
+Unipal stores only the minimum data necessary to provide functionality. Data is stored using reasonable technical and organizational safeguards designed to protect against unauthorized access, loss, or misuse.
+
+5. Data Sharing
+
+Unipal does not sell, rent, or share user data with third parties for marketing or commercial purposes.
+
+Data may be disclosed only if required by law, regulation, or valid legal process.
+
+6. User Control and Consent
+
+Use of the Extension is voluntary. By installing and using Unipal’s Canvas Extension, the user consents to the collection and use of information as described in this Privacy Policy.
+
+Users may remove the Extension at any time through their browser settings, which will immediately stop all data collection by the Extension.
+
+7. Children’s Privacy
+
+Unipal’s Canvas Extension is intended for use by students and educational users within institutional learning environments. The Extension does not knowingly collect personal information from individuals outside of Canvas-authenticated contexts.
+
+8. Data Retention
+
+Canvas-derived data is retained only for as long as necessary to provide the Extension’s services or as required for legitimate educational functionality. Data may be deleted upon account removal or discontinuation of use, subject to applicable legal obligations.
+
+9. Changes to This Policy
+
+Unipal reserves the right to update this Privacy Policy from time to time. Any changes will be reflected by updating the effective date and publishing the revised policy at the same URL.
+
+Continued use of the Extension after changes constitutes acceptance of the updated policy.
+
+10. Contact Information
+
+If you have questions or concerns regarding this Privacy Policy or Unipal’s Canvas Extension, you may contact:
+
+Unipal
+Email: rodrigomdcsol@gmail.com
